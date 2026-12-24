@@ -1,5 +1,122 @@
 const historicalRuns = [
   {
+    "runId": "51509947990",
+    "runNumber": "224",
+    "timestamp": "2026-12-24T04:34:06.210Z",
+    "branch": "master",
+    "env": "sit",
+    "suite": "smoke",
+    "trigger": "schedule",
+    "total": 9,
+    "passed": 5,
+    "failed": 1,
+    "skipped": 3,
+    "flaky": 0,
+    "passRate": 55.56,
+    "duration": 12107.972,
+    "tests": [
+      {
+        "name": "Next button is visible",
+        "file": "tests-ui/smoke.spec.ts",
+        "line": 20,
+        "column": 9,
+        "projectId": "ui-tests",
+        "status": "passed",
+        "duration": 3974,
+        "retries": 0,
+        "error": null
+      },
+      {
+        "name": "Previous button is visible",
+        "file": "tests-ui/smoke.spec.ts",
+        "line": 26,
+        "column": 9,
+        "projectId": "ui-tests",
+        "status": "passed",
+        "duration": 3614,
+        "retries": 0,
+        "error": null
+      },
+      {
+        "name": "Random Card button is visible after 3 iterations",
+        "file": "tests-ui/smoke.spec.ts",
+        "line": 31,
+        "column": 9,
+        "projectId": "ui-tests",
+        "status": "passed",
+        "duration": 4808,
+        "retries": 0,
+        "error": null
+      },
+      {
+        "name": "Card counter increases or decreases accordingly",
+        "file": "tests-ui/smoke.spec.ts",
+        "line": 44,
+        "column": 9,
+        "projectId": "ui-tests",
+        "status": "passed",
+        "duration": 7214,
+        "retries": 0,
+        "error": null
+      },
+      {
+        "name": "Parse some json data and random generation data",
+        "file": "tests-ui/smoke.spec.ts",
+        "line": 56,
+        "column": 9,
+        "projectId": "ui-tests",
+        "status": "passed",
+        "duration": 1126,
+        "retries": 0,
+        "error": null
+      },
+      {
+        "name": "Get Articles",
+        "file": "tests-api/api-tests.spec.ts",
+        "line": 20,
+        "column": 5,
+        "projectId": "api-tests",
+        "status": "failed",
+        "duration": 0,
+        "retries": 0,
+        "error": "Error: Expected status 200 but got 403\n\n Recent API Activity: \n====Request Details====\n{\n    \"apiRequestMethod\": \"POST\",\n    \"url\": \"https://conduit-api.bondaracademy.com/api/users/login\",\n    \"headers\": {},\n    \"body\": {\n        \"user\": {\n            \"email\": \"pwapiuser@test.com\",\n            \"password\": \"Welcome\"\n        }\n    }\n}\n\n====Response Details====\n{\n    \"statusCode\": 403,\n    \"body\": {\n        \"errors\": {\n            \"email or password\": [\n                \"is invalid\"\n            ]\n        }\n    }\n}"
+      },
+      {
+        "name": "Get Test Tags",
+        "file": "tests-api/api-tests.spec.ts",
+        "line": 34,
+        "column": 5,
+        "projectId": "api-tests",
+        "status": "skipped",
+        "duration": 0,
+        "retries": 0,
+        "error": null
+      },
+      {
+        "name": "Create and Delete Article",
+        "file": "tests-api/api-tests.spec.ts",
+        "line": 45,
+        "column": 5,
+        "projectId": "api-tests",
+        "status": "skipped",
+        "duration": 0,
+        "retries": 0,
+        "error": null
+      },
+      {
+        "name": "Create, Update, then Delete Article",
+        "file": "tests-api/api-tests.spec.ts",
+        "line": 92,
+        "column": 5,
+        "projectId": "api-tests",
+        "status": "skipped",
+        "duration": 0,
+        "retries": 0,
+        "error": null
+      }
+    ]
+  },
+  {
     "runId": "51246836251",
     "runNumber": "223",
     "timestamp": "2026-12-23T04:27:07.073Z",
